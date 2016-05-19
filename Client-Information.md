@@ -20,7 +20,7 @@ CloudFlare has some great optimisations out of the box and has a FREE tier! The 
 
 * full name
 * email
-* domain management to change nameservers
+* domain management (or your client to update their nameservers)
 
 
 ### Mailgun
