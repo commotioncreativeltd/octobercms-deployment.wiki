@@ -1,1 +1,3 @@
-Welcome to the octobercms-deployment wiki!
+# Introduction
+
+This guide will walk you through setting up the [October CMS](https://octobercms.com/) on [Amazon Web Services](https://aws.amazon.com/), utilising the FREE years tier. This is currently the workflow and hosting setup I use for the small business websites I build and manage. Not all steps are perfect, so please add issues or pull requests if you feel you can contribute to any aspect of this workflow / process / setup.
