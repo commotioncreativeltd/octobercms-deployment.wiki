@@ -45,3 +45,13 @@ With the newly associated Elastic IP we need to tell Forge about this change:
 4. click _Add Key_
 
 ## Setup new domain
+
+1. _Forge Dashboard > Edit client server > Sites_
+2. delete the default site
+3. add a new domain with the following details
+4. Root Domain: _clientname.hostcommotion.net_
+5. Directory (Optional): _public_
+6. (   ) Allow Wildcard Sub-Domains
+7. click _Add Site_
+
+This will take a second or two to install so with this time be sure to setup the DNS A record to point to the above IP and domain
