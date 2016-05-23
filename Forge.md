@@ -8,13 +8,15 @@ You can manage multiple provider accounts in Forge which is great. I add all my 
 4. Once happy click _Save_
 5. Head on back to the main dashboard and spin up a new server, making sure to select your newly created client from the dropdown list
 6. Below are the naming conventions and settings I use for a new server (in most case I utilise AWS free tier)
-6a. Name: commotion-creative (client name in a slugable format)
-6b. Server Size: 1 GiB RAM - 1 vCPU - $0.013 / Hour - $10 / Month
-6c. Region: Ireland
-6d. Database Name (Optional): commotioncreative (client name all lower case and no spaces)
-6e. [ ] Provision As Load Balancer
-6f. [ ] Install HHVM & Hack
-6g. [-] Install MariaDB 10.1
+
+* Name: commotion-creative (client name in a slugable format)
+* Server Size: 1 GiB RAM - 1 vCPU - $0.013 / Hour - $10 / Month
+* Region: Ireland
+* Database Name (Optional): commotioncreative (client name all lower case and no spaces)
+* (   ) Provision As Load Balancer
+* (   ) Install HHVM & Hack
+* ( - ) Install MariaDB 10.1
+
 7. Once happy click _Create Server_
 
 This process can sometimes take 30 minutes (usually about 10) so start playing [Clash of Clans](https://clashofclans.com/)! Once complete Forge will email you you're server details. Be sure to make a note of the following:
