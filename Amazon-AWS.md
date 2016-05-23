@@ -18,3 +18,17 @@ There are a few preparation steps I take to setup the Amazon account and what yo
 12. Once selected click _Attach Policy_
 13. Go back to _Users_ and do the same for _website_ user, however, add the following policy instead:
 13.a _AmazonS3FullAccess_
+
+***
+
+## Associate an Elastic IP
+
+I like to associate an Elastic IP to the newly created server instance. This way I can, as and when needed, spin up a new EC2 instance, configure it, deploy the website and then associate the IP to the new instance. This way there's no need to change client DNS records.
+
+1. within the AWS Management Console go to _Services > Compute > EC2_
+2. in the sidebar will be _Elastic IPs_
+3. click _Allocate New Address_ and confirm
+
+A small note on Elastic IPs: Amazon charge for Elastic IPs **NOT** being used so be sure to associate the IP (our next step) to our new EC2 instance soon as possible and don't leave it sitting there unassociated!
+
+4. 
