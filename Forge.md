@@ -17,6 +17,11 @@ You can manage multiple provider accounts in Forge which is great. I add all my 
 6g. [-] Install MariaDB 10.1
 7. Once happy click _Create Server_
 
-This process can sometimes take 30 minutes (usually about 10) so start playing [Clash of Clans](https://clashofclans.com/)! Once complete Forge will email you you're server details. Be sure to note these down.
+This process can sometimes take 30 minutes (usually about 10) so start playing [Clash of Clans](https://clashofclans.com/)! Once complete Forge will email you you're server details. Be sure to make a note of the following:
+
+1. Username
+2. Sudo Password
+3. Database Username
+4. Database Password
 
 ## Setup SSH keys to the server
