@@ -4,4 +4,5 @@
 4. [Associate new Elastic IP to EC2 instance](https://github.com/commotioncreativeltd/octobercms-deployment/wiki/Amazon-AWS#associate-an-elastic-ip)
 5. [Update Forge server meta information](https://github.com/commotioncreativeltd/octobercms-deployment/wiki/Forge#update-forge-server-meta-information)
 6. [Setup SSH keys to the server](https://github.com/commotioncreativeltd/octobercms-deployment/wiki/Forge#setup-ssh-keys-to-the-server)
+7. [Setup new domain](https://github.com/commotioncreativeltd/octobercms-deployment/wiki/Forge#setup-new-domain)
 6. Firm up AWS security groups and settings
