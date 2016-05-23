@@ -24,4 +24,6 @@ This process can sometimes take 30 minutes (usually about 10) so start playing [
 3. Database Username
 4. Database Password
 
+Once the details are securely saved I like to delete the email.
+
 ## Setup SSH keys to the server
