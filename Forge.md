@@ -38,3 +38,8 @@ With the newly associated Elastic IP we need to tell Forge about this change:
 4. This should return _Successful_, if not start to panic!
 
 ## Setup SSH keys to the server
+
+1. _Forge Dashboard > Edit client server > SSH Keys_
+2. Enter a name i.e _commotion-mat-macbook_
+3. copy your public SSH key. An easy way to get this I find is to open the file in something like _Sublime_. Example command: _sublime ~/.ssh/id_rsa.pub_
+4. click _Add Key_
