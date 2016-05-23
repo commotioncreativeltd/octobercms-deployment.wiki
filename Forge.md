@@ -26,4 +26,13 @@ This process can sometimes take 30 minutes (usually about 10) so start playing [
 
 Once the details are securely saved I like to delete the email.
 
+## Update Forge server meta information
+
+With the newly associated Elastic IP we need to tell Forge about this change:
+
+1. Go to the Forge dashboard and select the client server from the list (click the pencil icon)
+2. go to the _Meta_ tab, update the IP address to the newly created Elastic IP and click _Update Metadata_
+3. Head back to the Forge Dashboard and click the refresh button on the new client server
+4. This should return _Successful_, if not start to panic!
+
 ## Setup SSH keys to the server
