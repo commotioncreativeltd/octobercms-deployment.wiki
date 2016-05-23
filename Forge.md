@@ -43,3 +43,5 @@ With the newly associated Elastic IP we need to tell Forge about this change:
 2. Enter a name i.e _commotion-mat-macbook_
 3. copy your public SSH key. An easy way to get this I find is to open the file in something like _Sublime_. Example command: _sublime ~/.ssh/id_rsa.pub_
 4. click _Add Key_
+
+## Setup new domain
