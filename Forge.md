@@ -99,3 +99,4 @@ php artisan october:mirror public/
 **NOTE** : This also presumes you've already manually run a `git clone repotoclone.git plugins/namespace/pluginame` command.
 
 6. _Save Deploy Script_ and _Enable Quick Deploy_
+7. Now click the _Environment_ tab and enter your environment details. I copy these from my local development file and modify where needed i.e. database settings
