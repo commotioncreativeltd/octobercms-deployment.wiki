@@ -55,3 +55,47 @@ With the newly associated Elastic IP we need to tell Forge about this change:
 7. click _Add Site_
 
 This will take a second or two to install so with this time be sure to setup the DNS A record to point to the above IP and domain
+
+## Deploy Website
+
+1. _Forge Dashboard > Edit client server > Sites > Edit Domain > Apps_
+2. enter the Git repo details
+3. ( - ) Install Composer Dependencies
+4. click _Install Repository_
+
+This can take a few minutes so take a break or get a drink.
+
+I've found this process to fail on a few occasions. The main one is that the server deployed hasn't enough memory to complete the installation of all _composer_ dependancies the project requires. If this happens you can stop the server _ngix_ and _mysql_ services, deploy again and turn the services back on. This has worked every time for me so if it doesn't for you, I'm not sure sorry :-/
+
+5. Once deployed we need to modify the deploy script
+
+```
+cd /home/forge/webfolder
+git pull origin master
+composer install --no-interaction --no-dev --prefer-dist
+php artisan october:up
+php artisan october:mirror public/
+```
+
+I sometimes add in private repos here too so for example:
+
+```
+cd /home/forge/webfolder
+git pull origin master
+composer install --no-interaction --no-dev --prefer-dist
+php artisan october:up
+
+# private repo plugin
+cd plugins/namespace/pluginname
+git pull origin master
+composer install --no-interaction --no-dev --prefer-dist
+cd ../../../
+
+php artisan october:mirror public/
+```
+
+**WARNING** : This is current untested code so please exercise caution, however the logic works in my head and I've run a manually version of this process locally a few times. Will update when I test more.
+
+**NOTE** : This also presumes you've already manually run a `git clone repotoclone.git plugins/namespace/pluginame` command.
+
+6. _Save Deploy Script_ and _Enable Quick Deploy_
