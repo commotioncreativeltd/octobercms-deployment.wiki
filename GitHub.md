@@ -204,27 +204,3 @@ nbproject
 10. clear the `README.md` file
 16. add git repo into desktop app, commit to `master` then sync
 17. create `dev` and `web` branch and publish to github
-4. make new forge site
-5. remove "public" Web Directory
-7. connect to `web` repo
-9. edit deploy script
-```
-- php artisan migrate --force
-+ php artisan october:up
-```
-10. Turn on Quick Deploy in Forge
-14. create a `.env` for production
-15. setup SSL certificate
-14. run `php artisan october:up`
-16. set your active theme `php artisan theme:use myproject-theme`
-17. login to the website and change default admin details
-```
-username: admin
-password: admin
-```
-18. attach forge install to project
-19. download plugins
-20. clone any private plugins from Git then run `php artisan october:up`
-1. commit changes from server and push to `web` branch
-2. using desktop app sync `web` branch then merge it into `dev` branch
-3. start to build website
