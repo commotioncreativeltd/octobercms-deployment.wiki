@@ -199,6 +199,7 @@ nbproject
 # more folders
 /themes/**/assets/node_modules
 /themes/demo
+/plugins/commotion
 ```
 10. clear the `README.md` file
 11. remove the `October.Demo` plugin
