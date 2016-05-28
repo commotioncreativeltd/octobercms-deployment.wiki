@@ -200,6 +200,7 @@ nbproject
 /themes/**/assets/node_modules
 /themes/demo
 /plugins/commotion
+/public
 ```
 10. clear the `README.md` file
 16. add git repo into desktop app, commit to `master` then sync
