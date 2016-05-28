@@ -202,11 +202,6 @@ nbproject
 /plugins/commotion
 ```
 10. clear the `README.md` file
-11. remove the `October.Demo` plugin
-12. create a project at [October CMS - Projects](https://octobercms.com/account/project/dashboard)
-13. add all required plugins to the project [October CMS Plugins](https://octobercms.com/plugins)
-14. sync the plugins to local
-15. clone any private plugins from Git then run `php artisan october:up`
 16. add git repo into desktop app, commit to `master` then sync
 17. create `dev` and `web` branch and publish to github
 4. make new forge site
