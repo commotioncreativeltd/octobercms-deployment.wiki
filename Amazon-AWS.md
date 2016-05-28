@@ -58,3 +58,4 @@ A small note on Elastic IPs: Amazon charge for Elastic IPs **NOT** being used so
 4. now you see your new Elastic IP in the list _right-click > Associate Address_
 5. click into the _instance_ field and it will auto populate a dropdown with your new EC2 Instance - click on it to select
 6. then click _Associate_
+7. setup your development domain DNS record to this IP
