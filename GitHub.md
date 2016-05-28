@@ -131,11 +131,12 @@ FILE_AWS_SECRET='** ENTER HERE THE 'WEBSITE' AWS SECURITY USER **'
 FILE_AWS_REGION='eu-west-1'
 FILE_AWS_BUCKET='** ENTER HERE THE S3 BUCKET **'
 
-SESSION_SECURE=true
+SESSION_SECURE=false
 ```
 
 6. create a database with homestead and update `.env` file with name
 6. run the `php artisan october:up` command in initialize October CMS
+7. run the `php artisan october:mirror public/` command to setup the public folder structure
 7. login to the website and change default admin details
 ```
 username: admin
