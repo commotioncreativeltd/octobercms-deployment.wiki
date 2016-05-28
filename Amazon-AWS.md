@@ -21,6 +21,30 @@ There are a few preparation steps I take to setup the Amazon account and what yo
 
 ***
 
+## Setup S3 Bucket
+
+1. go to the __AWS Management Console > Services > Storage and Content Delivery > S3__
+2. click __Create Bucket__ and enter a bucket name making sure the region is __Ireland__
+3. Once created you should see in the right hand sidebar __Permissions__ - under this section click __Add bucket policy__. Enter the below policy replacing __BUCKETNAME__ with the name used in step 2.
+```
+{
+    "Version": "2008-10-17",
+    "Id": "Policy1397632521960",
+    "Statement": [
+        {
+            "Sid": "Stmt1397633323327",
+            "Effect": "Allow",
+            "Principal": {
+                "AWS": "*"
+            },
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::BUCKETNAME/*"
+        }
+    ]
+}
+```
+4. click into the bucket on the left hand side and create two folders named __media__ and __uploads__
+
 ## Associate an Elastic IP
 
 I like to associate an Elastic IP to the newly created server instance. This way I can, as and when needed, spin up a new EC2 instance, configure it, deploy the website and then associate the IP to the new instance. This way there's no need to change client DNS records.
