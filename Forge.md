@@ -37,30 +37,6 @@ With the newly associated Elastic IP we need to tell Forge about this change:
 3. Head back to the Forge Dashboard and click the refresh button on the new client server
 4. This should return _Successful_, if not start to panic!
 
-## Setup S3 Bucket
-
-1. go to the __AWS Management Console > Services > Storage and Content Delivery > S3__
-2. click __Create Bucket__ and enter a bucket name making sure the region is __Ireland__
-3. Once created you should see in the right hand sidebar __Permissions__ - under this section click __Add bucket policy__. Enter the below policy replacing __BUCKETNAME__ with the name used in step 2.
-```
-{
-    "Version": "2008-10-17",
-    "Id": "Policy1397632521960",
-    "Statement": [
-        {
-            "Sid": "Stmt1397633323327",
-            "Effect": "Allow",
-            "Principal": {
-                "AWS": "*"
-            },
-            "Action": "s3:GetObject",
-            "Resource": "arn:aws:s3:::BUCKETNAME/*"
-        }
-    ]
-}
-```
-4. click into the bucket on the left hand side and create two folders named __media__ and __uploads__
-
 ## Setup SSH keys to the server
 
 1. _Forge Dashboard > Edit client server > SSH Keys_
