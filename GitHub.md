@@ -134,7 +134,7 @@ FILE_AWS_BUCKET='** ENTER HERE THE S3 BUCKET **'
 SESSION_SECURE=true
 ```
 
-6. create a database with homestead
+6. create a database with homestead and update `.env` file with name
 6. run the `php artisan october:up` command in initialize October CMS
 7. login to the website and change default admin details
 ```
