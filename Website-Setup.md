@@ -7,5 +7,5 @@
 6. [Update Forge server meta information](https://github.com/commotioncreativeltd/octobercms-deployment/wiki/Forge#update-forge-server-meta-information)
 8. [Setup SSH keys to the server](https://github.com/commotioncreativeltd/octobercms-deployment/wiki/Forge#setup-ssh-keys-to-the-server)
 9. [Setup new domain](https://github.com/commotioncreativeltd/octobercms-deployment/wiki/Forge#setup-new-domain)
-10. [Deploy Website](https://github.com/commotioncreativeltd/octobercms-deployment/wiki/Forge#deply-website)
+10. [Deploy Website](https://github.com/commotioncreativeltd/octobercms-deployment/wiki/Forge#deploy-website)
 11. Firm up AWS security groups and settings
