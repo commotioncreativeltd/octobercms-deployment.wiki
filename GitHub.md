@@ -92,7 +92,7 @@ cd myproject
 ```
 **session.php**
 ```
-	'secure' => env('SESSION_SECURE', true'),
+	'secure' => env('SESSION_SECURE', true),
 ```
 5. create local `.env` file with the following:
 ```
