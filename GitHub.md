@@ -16,7 +16,7 @@ cd myproject
 
 **app.php**
 ```
-    'debug' => enc('APP_DEBUG', true),
+    'debug' => env('APP_DEBUG', true),
     ...
     'url' => env('APP_URL', 'http://localhost'),
 ```
